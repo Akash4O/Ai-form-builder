@@ -1,0 +1,32 @@
+{
+  "name": "ai-form-builder",
+  "version": "1.0.0",
+  "description": "AI-Generated Survey and Form Builder using MERN Stack and Claude API",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm run setup:backend && npm run setup:frontend",
+    "setup:backend": "cd backend && npm install",
+    "setup:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "form-builder",
+    "survey",
+    "ai",
+    "claude",
+    "mern",
+    "react",
+    "mongodb",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-form-builder"
+  }
+}
